@@ -1,33 +1,26 @@
-![Raj Gupta — software engineering, backend systems and developer tools.](profile-banner.png)
+I'm Raj Gupta, a BCA student in Nagpur, India. I build backend systems and developer tools with Python and TypeScript.
 
-<p align="center">BCA student · Nagpur, India · Open to remote engineering internships</p>
-<p align="center"><a href="https://www.linkedin.com/in/rajgupta3200">LinkedIn</a> · <a href="https://github.com/Raj-3200?tab=repositories">Explore my work</a></p>
+I'm open to remote engineering internships. You can reach me on [LinkedIn](https://www.linkedin.com/in/rajgupta3200).
 
----
+## [RepoBuddy](https://github.com/Raj-3200/RepoBuddy)
 
-I enjoy turning rough requirements into useful, reliable software—from lab workflows to tools for understanding unfamiliar codebases.
+Shows what depends on a file before you change it. RepoBuddy parses a repository, builds a dependency graph and suggests what to review.
 
-## Selected work
+```text
+email.py
+├─ notifications.py  HTTP route
+├─ send_emails.py    worker
+└─ helpers.py
+```
 
-### 01 / [RepoBuddy](https://github.com/Raj-3200/RepoBuddy)
-Explore unfamiliar codebases through dependency maps, static analysis and evidence-grounded search. Its impact analyzer traces affected files through the dependency graph.
+Changing `email.py` affects these three files. The example is simplified from a [unit test](https://github.com/Raj-3200/RepoBuddy/blob/15d98426b5191de0dc63b776012360fb1addb840/backend/tests/test_impact_analyzer.py#L84-L108) for the [impact analyzer](https://github.com/Raj-3200/RepoBuddy/blob/main/backend/app/analysis/impact_analyzer.py).
 
-> Test fixture: a change to `email.py` points to affected notifications, workers and utilities.
+Built with Python, FastAPI, PostgreSQL, Celery and Next.js.
 
-`Developer tools` · [Impact analyzer tests](https://github.com/Raj-3200/RepoBuddy/blob/main/backend/tests/test_impact_analyzer.py)
+## [Care Diagnostics](https://github.com/Raj-3200/care-diagnostics)
 
-### 02 / [Care Diagnostics](https://github.com/Raj-3200/care-diagnostics)
-A laboratory information system with a result workflow: verified results are final, while rejected results can be re-entered.
+A laboratory management system. Each result is entered, then verified or rejected. Rejected results can be re-entered, and a report can't be generated until every result for the visit is verified.
 
-`Lab operations` · [Database schema](https://github.com/Raj-3200/care-diagnostics/blob/master/prisma/schema.prisma) · [Result workflow](https://github.com/Raj-3200/care-diagnostics/blob/master/src/core/state-machine.ts#L197-L212)
+In the code: [result states](https://github.com/Raj-3200/care-diagnostics/blob/572472933e9c000b6c81b76eca6a21b3ce39d7af/src/core/state-machine.ts#L197-L212), [report checks](https://github.com/Raj-3200/care-diagnostics/blob/master/src/modules/report/report.service.ts) and [database schema](https://github.com/Raj-3200/care-diagnostics/blob/master/prisma/schema.prisma).
 
-### 03 / [PrimeX CRM](https://github.com/Raj-3200/primex-crm)
-Connects customer records, service orders, scheduling, invoices and operational reporting.
-
-`Business systems` · [CI workflow](https://github.com/Raj-3200/primex-crm/blob/master/.github/workflows/ci-cd.yml)
-
-## Working with
-
-`FastAPI` · `Next.js` · `PostgreSQL` · `Redis` · `Celery` · `Docker` · `Git`
-
-Currently deepening my Linux and infrastructure fundamentals while building practical software.
+Built with TypeScript, Express, Prisma, PostgreSQL and Next.js.
