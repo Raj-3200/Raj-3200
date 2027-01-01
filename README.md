@@ -12,12 +12,14 @@ I enjoy turning rough requirements into useful, reliable software—from lab wor
 ### 01 / [RepoBuddy](https://github.com/Raj-3200/RepoBuddy)
 Explore unfamiliar codebases through dependency maps, static analysis and evidence-grounded search. Its impact analyzer traces affected files through the dependency graph.
 
+> Test fixture: a change to `email.py` points to affected notifications, workers and utilities.
+
 `Developer tools` · [Impact analyzer tests](https://github.com/Raj-3200/RepoBuddy/blob/main/backend/tests/test_impact_analyzer.py)
 
 ### 02 / [Care Diagnostics](https://github.com/Raj-3200/care-diagnostics)
-A laboratory information management system for results, validation, corrections and report generation.
+A laboratory information system with a result workflow: verified results are final, while rejected results can be re-entered.
 
-`Lab operations` · [Database schema](https://github.com/Raj-3200/care-diagnostics/blob/master/prisma/schema.prisma)
+`Lab operations` · [Database schema](https://github.com/Raj-3200/care-diagnostics/blob/master/prisma/schema.prisma) · [Result workflow](https://github.com/Raj-3200/care-diagnostics/blob/master/src/core/state-machine.ts#L197-L212)
 
 ### 03 / [PrimeX CRM](https://github.com/Raj-3200/primex-crm)
 Connects customer records, service orders, scheduling, invoices and operational reporting.
