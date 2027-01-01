@@ -1,5 +1,5 @@
-<h1 align="center">Raj Gupta</h1>
-<p align="center"><strong>Software Engineering · Backend Systems · Developer Tools</strong></p>
+![Raj Gupta — software engineering, backend systems and developer tools.](profile-banner.png)
+
 <p align="center">BCA student · Nagpur, India · Open to remote engineering internships</p>
 <p align="center"><a href="https://www.linkedin.com/in/rajgupta3200">LinkedIn</a> · <a href="https://github.com/Raj-3200?tab=repositories">Explore my work</a></p>
 
