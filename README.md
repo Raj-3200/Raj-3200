@@ -9,20 +9,23 @@ I build software for real operational problems: from laboratory workflows and bu
 
 ## Selected work
 
-| Project | What it does | Engineering focus |
-| :--- | :--- | :--- |
-| **[RepoBuddy](https://github.com/Raj-3200/RepoBuddy)** | Explores unfamiliar codebases through dependency maps, static analysis and evidence-grounded code search. | FastAPI, PostgreSQL/pgvector, Redis, Celery, Next.js |
-| **[Care Diagnostics](https://github.com/Raj-3200/care-diagnostics)** | Laboratory information management system for results, validation, corrections and report generation. | Data integrity, clinical workflows, REST APIs, PostgreSQL |
-| **[PrimeX CRM](https://github.com/Raj-3200/primex-crm)** | Connects customer records, service orders, scheduling, invoices and operational reporting. | Workflow automation, data modeling, backend integration |
+### 01 / [RepoBuddy](https://github.com/Raj-3200/RepoBuddy)
+Explores unfamiliar codebases through dependency maps, static  analysis and evidence-grounded code search. Its impact analyzer uses the dependency graph to show affected files and a review order.
 
-## Engineering interests
+[Inspect the impact analyzer tests](https://github.com/Raj-3200/RepoBuddy/blob/main/backend/tests/test_impact_analyzer.py)
 
-- **Backend engineering:** APIs, background jobs, validation and predictable error handling.
-- **Data and systems:** relational modeling, search, caching and reliable integrations.
-- **Engineering practice:** testing, Docker, Git, clear documentation and shipping useful features.
+### 02 / [Care Diagnostics](https://github.com/Raj-3200/care-diagnostics)
+A laboratory information management system for results, validation, corrections and report generation.
 
-## Currently
+[Explore the database schema](https://github.com/Raj-3200/care-diagnostics/blob/master/prisma/schema.prisma)
 
-Deepening my Linux and infrastructure fundamentals while building practical software. I'm looking to join a growing product team where I can contribute to real work, learn through code reviews and take increasing ownership over time.
+### 03 / [PrimeX CRM](https://github.com/Raj-3200/primex-crm)
+Connects customer records, service orders, scheduling, invoices and operational reporting.
 
-**Let's connect:** [LinkedIn](https://www.linkedin.com/in/rajgupta3200) · [GitHub repositories](https://github.com/Raj-3200?tab=repositories)
+[View the CI workflow](https://github.com/Raj-3200/primex-crm/blob/master/.github/workflows/ci-cd.yml)
+
+## Working with
+
+FastAPI · Next.js · PostgreSQL · Redis · Celery · Docker · Git
+
+Currently deepening my Linux and infrastructure fundamentals while building practical software.
