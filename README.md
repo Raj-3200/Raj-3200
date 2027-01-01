@@ -1,4 +1,4 @@
-I'm Raj Gupta, a BCA student in Nagpur, India. I build backend systems and developer tools with Python and TypeScript.
+I'm Raj Gupta. I build backend systems and developer tools with Python and TypeScript.
 
 I'm open to remote engineering internships. You can reach me on [LinkedIn](https://www.linkedin.com/in/rajgupta3200).
 
